@@ -864,8 +864,17 @@ const cadastroEnviar = document.getElementById('cadastro-enviar');
 const cadastroServico = document.getElementById('cadastro-servico');
 let cadastroAssunto = '';
 let cadastroServicoOrigem = '';
+function cadastroCamposValidos(){
+  const campos=document.querySelectorAll('#form-cadastro [required]');
+  return Array.from(campos).every(function(campo){
+    if(campo.closest('[hidden]') || campo.disabled)return true;
+    if(campo.type==='checkbox')return campo.checked && campo.checkValidity();
+    if(typeof campo.value==='string' && !campo.value.trim())return false;
+    return campo.checkValidity();
+  });
+}
 function atualizarEstadoEnvio(){
-  cadastroEnviar.disabled = !cadastroAceite.checked || !cadastroServico.value;
+  cadastroEnviar.disabled = !cadastroCamposValidos();
 }
 function atualizarPerguntasServico(){
   const avulso=cadastroServico.value==='Treino On-line Avulso';
@@ -880,6 +889,8 @@ cadastroServico.addEventListener('change',function(){
   atualizarEstadoEnvio();
 });
 cadastroAceite.addEventListener('change',atualizarEstadoEnvio);
+document.getElementById('form-cadastro').addEventListener('input',atualizarEstadoEnvio);
+document.getElementById('form-cadastro').addEventListener('change',atualizarEstadoEnvio);
 atualizarPerguntasServico();
 atualizarEstadoEnvio();
 function abrirCadastro(event,link){
@@ -929,6 +940,10 @@ document.getElementById('form-cadastro').addEventListener('submit',function(e){
     return;
   }
   if(!this.reportValidity())return;
+  if(!cadastroCamposValidos()){
+    atualizarEstadoEnvio();
+    return;
+  }
   const nome=document.getElementById('cadastro-nome').value.trim();
   const servico=cadastroServico.value;
   const telefone=document.getElementById('cadastro-telefone').value.trim();
