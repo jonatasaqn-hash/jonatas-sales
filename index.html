@@ -345,9 +345,9 @@ footer .footer-mark svg{height:100%!important;width:100%!important}
 <section class="avulso-incluido" aria-labelledby="avulso-incluido-titulo">
 <h4 id="avulso-incluido-titulo"><span aria-hidden="true">✓</span> O QUE VOCÊ RECEBE</h4>
 <ul class="avulso-beneficios-tres">
-<li class="avulso-beneficio-item"><svg class="avulso-feature-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="7" width="30" height="26" rx="2"/><path d="M5 40h38M19 33l-2 7m12-7 2 7M19 16l-5 5 5 5m10-10 5 5-5 5"/></svg><strong>Treino personalizado</strong><span>Organizado no aplicativo.</span></li>
-<li class="avulso-beneficio-item"><svg class="avulso-feature-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="7" y="11" width="34" height="30" rx="3"/><path d="M15 5v12M33 5v12M7 21h34M15 29h5M27 29h5M15 35h5"/></svg><strong>3 meses de acesso</strong><span>Ao treino no aplicativo.</span></li>
-<li class="avulso-beneficio-item"><svg class="avulso-feature-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M36 17a15 15 0 0 0-26 3M10 11v9h9M12 31a15 15 0 0 0 26-3M38 37v-9h-9"/></svg><strong>Possibilidade de ajuste ou troca</strong><span>Do treino, após uma nova contratação por mais 3 meses.</span></li>
+<li class="avulso-beneficio-item"><svg class="avulso-feature-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="7" width="30" height="26" rx="2"/><path d="M5 40h38M19 33l-2 7m12-7 2 7M19 16l-5 5 5 5m10-10 5 5-5 5"/></svg><strong>Treino personalizado</strong><span>organizado no aplicativo.</span></li>
+<li class="avulso-beneficio-item"><svg class="avulso-feature-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="7" y="11" width="34" height="30" rx="3"/><path d="M15 5v12M33 5v12M7 21h34M15 29h5M27 29h5M15 35h5"/></svg><strong>3 meses de acesso</strong><span>ao treino no aplicativo.</span></li>
+<li class="avulso-beneficio-item"><svg class="avulso-feature-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M36 17a15 15 0 0 0-26 3M10 11v9h9M12 31a15 15 0 0 0 26-3M38 37v-9h-9"/></svg><strong>Possibilidade de ajuste ou troca</strong><span>do treino, após uma nova contratação por mais 3 meses.</span></li>
 </ul>
 </section>
 </div>
@@ -701,6 +701,10 @@ header .nav a.logo-header .header-logo-sub i,footer .header-logo-sub i{backgroun
 #servicos .cards>.consultoria-card .servico-largo-resumo>p{font-weight:700}
 #servicos .consultoria-card .consultoria-beneficio>p{font-weight:700}
 #servicos .consultoria-card .consultoria-atualizacao p{font-weight:700}
+
+/* Treino Avulso — aproxima títulos e descrições sem alterar fontes */
+#servicos .avulso-card .avulso-comparacao .avulso-beneficio-item>span{margin-top:-4px}
+@media(max-width:740px){#servicos .avulso-card .avulso-comparacao .avulso-beneficio-item>span{margin-top:0}}
 </style>
 <div id="cadastro-online" role="dialog" aria-modal="true" aria-labelledby="cadastro-titulo">
 <div class="cadastro-box"><button class="cadastro-fechar" type="button" onclick="fecharCadastro()" aria-label="Fechar cadastro">×</button>
