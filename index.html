@@ -311,7 +311,16 @@ footer .footer-mark svg{height:100%!important;width:100%!important}
 <div class="servico-largo-grid">
   <div class="servico-largo-resumo">
 <p>Acompanhamento à distância com treino exclusivo e contato direto com o professor.</p>
-<ul><li>Treino no aplicativo, com vídeos e timer</li><li>Contato via WhatsApp para dúvidas e correções</li><li>Acompanhamento de cargas e ajustes</li><li>Ajustes antecipados por necessidade médica ou terapêutica, sem custo adicional</li><li><strong>Após 2 meses, o treino poderá ser completamente substituído ou ajustado, conforme a avaliação do professor.</strong></li></ul>
+<div class="consultoria-beneficios" aria-labelledby="consultoria-beneficios-titulo">
+<h4 id="consultoria-beneficios-titulo">O QUE VOCÊ RECEBE</h4>
+<div class="consultoria-beneficios-grid">
+<div class="consultoria-beneficio"><span class="consultoria-beneficio-icone" aria-hidden="true">▣</span><strong>Treino no aplicativo</strong><p>Vídeos e timer para orientar a execução.</p></div>
+<div class="consultoria-beneficio"><span class="consultoria-beneficio-icone" aria-hidden="true">✆</span><strong>Contato via WhatsApp</strong><p>Canal direto para dúvidas e correções.</p></div>
+<div class="consultoria-beneficio"><span class="consultoria-beneficio-icone" aria-hidden="true">↗</span><strong>Acompanhamento de cargas</strong><p>Monitoramento e ajustes do treino.</p></div>
+<div class="consultoria-beneficio"><span class="consultoria-beneficio-icone" aria-hidden="true">✚</span><strong>Ajustes antecipados</strong><p>Por necessidade médica ou terapêutica, sem custo adicional.</p></div>
+</div>
+<div class="consultoria-atualizacao"><h5>ATUALIZAÇÃO DO TREINO</h5><p>Após 2 meses, o treino poderá ser completamente substituído ou ajustado, conforme a avaliação do professor.</p></div>
+</div>
   </div>
   <div class="servico-largo-opcoes">
 <div class="consultoria-modalidades" aria-label="Valores e regras da consultoria on-line"><h4>ESCOLHA SUA FORMA DE CONTRATAÇÃO</h4>
@@ -620,6 +629,19 @@ header .nav a.logo-header .header-logo-sub i,footer .header-logo-sub i{backgroun
  #servicos .cards>.card .servico-largo-resumo>ul li{font-size:14px}
  #servicos .avulso-card .servico-largo-opcoes .price.avulso{padding:18px 12px;font-size:23px}
 }
+
+/* Consultoria On-line — Opção 2 aprovada: quatro quadros de benefícios */
+#servicos .consultoria-card .consultoria-beneficios{margin-top:20px;min-width:0}
+#servicos .consultoria-card .consultoria-beneficios>h4{font-family:'Teko','Barlow Condensed',Impact,sans-serif;font-size:clamp(23px,2.4vw,29px);font-weight:900;line-height:1.15;color:#151515;margin:0 0 14px}
+#servicos .consultoria-card .consultoria-beneficios-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+#servicos .consultoria-card .consultoria-beneficio{min-width:0;min-height:117px;border:1.5px solid #ff641c;background:#fff;padding:14px 15px;box-sizing:border-box}
+#servicos .consultoria-card .consultoria-beneficio-icone{display:block;color:#ff641c;font-size:23px;font-weight:900;line-height:1.1;margin-bottom:4px}
+#servicos .consultoria-card .consultoria-beneficio>strong{display:block;color:#171717;font-size:clamp(14px,1.2vw,16px);line-height:1.3;font-weight:900;margin:0 0 5px;overflow-wrap:anywhere}
+#servicos .consultoria-card .consultoria-beneficio>p{color:#555;font-size:clamp(13px,1.1vw,14px);line-height:1.5;margin:0}
+#servicos .consultoria-card .consultoria-atualizacao{margin-top:13px;padding:15px 18px;background:#fff6f0;border-left:4px solid #ff641c}
+#servicos .consultoria-card .consultoria-atualizacao h5{font-family:'Teko','Barlow Condensed',Impact,sans-serif;color:#1b1b1b;font-size:clamp(20px,2vw,25px);font-weight:900;line-height:1.2;margin:0 0 5px}
+#servicos .consultoria-card .consultoria-atualizacao p{color:#444;font-size:clamp(13px,1.1vw,15px);line-height:1.6;margin:0}
+@media(max-width:580px){#servicos .consultoria-card .consultoria-beneficios-grid{grid-template-columns:minmax(0,1fr)}#servicos .consultoria-card .consultoria-beneficio{min-height:0}#servicos .consultoria-card .consultoria-beneficios{margin-top:18px}}
 </style>
 <div id="cadastro-online" role="dialog" aria-modal="true" aria-labelledby="cadastro-titulo">
 <div class="cadastro-box"><button class="cadastro-fechar" type="button" onclick="fecharCadastro()" aria-label="Fechar cadastro">×</button>
