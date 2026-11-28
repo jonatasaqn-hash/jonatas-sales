@@ -338,9 +338,9 @@ footer .footer-mark svg{height:100%!important;width:100%!important}
 <a class="btn" href="#cadastro-online" data-servico="Consultoria On-line" onclick="abrirCadastro(event,this)">Quero começar ↗</a>
 </div></article>
 <article class="card avulso-card"><div class="num">02</div><h3>TREINO<br>ON-LINE AVULSO</h3>
+<p class="avulso-intro">Seu <strong>treino individualizado no aplicativo</strong>, com acesso por <strong>3 meses</strong>. Ideal para quem deseja receber um planejamento de treino sem acompanhamento contínuo do professor.</p>
 <div class="servico-largo-grid">
   <div class="servico-largo-resumo">
-<p>Seu <strong>treino individualizado no aplicativo</strong>, com acesso por <strong>3 meses</strong>. Ideal para quem deseja receber um planejamento de treino sem acompanhamento contínuo do professor.</p>
 <div class="avulso-comparacao" aria-label="O que você recebe no Treino On-line Avulso">
 <section class="avulso-incluido" aria-labelledby="avulso-incluido-titulo">
 <h4 id="avulso-incluido-titulo"><span aria-hidden="true">✓</span> O QUE VOCÊ RECEBE</h4>
@@ -655,6 +655,47 @@ header .nav a.logo-header .header-logo-sub i,footer .header-logo-sub i{backgroun
 #servicos .avulso-card .avulso-comparacao .avulso-beneficio-item span{color:#4b4b4b;font-size:clamp(11px,1vw,14px);line-height:1.4;display:block}
 @media(max-width:1080px){#servicos .avulso-card .servico-largo-grid{grid-template-columns:minmax(0,1fr)}#servicos .avulso-card .servico-largo-opcoes{padding:20px 0 0;border-left:0;border-top:2px solid #ff641c;min-height:0}}
 @media(max-width:630px){#servicos .avulso-card .avulso-comparacao .avulso-beneficios-tres{grid-template-columns:1fr}#servicos .avulso-card .avulso-comparacao .avulso-beneficio-item{padding:14px 10px;gap:5px}#servicos .avulso-card .avulso-comparacao .avulso-beneficio-item+li{border-left:0;border-top:1px solid #e9cdc0}#servicos .avulso-card .avulso-comparacao .avulso-incluido{padding:17px 14px}#servicos .avulso-card .avulso-comparacao .avulso-beneficio-item strong{font-size:16px}#servicos .avulso-card .avulso-comparacao .avulso-beneficio-item span{font-size:14px}}
+
+/* Ajuste visual Treino On-line Avulso — quadro único com três benefícios e preço legível */
+#servicos .avulso-card .avulso-intro{max-width:860px;margin:0 0 26px;color:#3c3c3c;font-size:clamp(15px,1.45vw,18px);line-height:1.7}
+#servicos .avulso-card .avulso-intro strong{color:#1c1c1c;font-weight:850}
+#servicos .avulso-card .servico-largo-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(280px,.8fr);gap:clamp(22px,3vw,38px);align-items:center;min-width:0}
+#servicos .avulso-card .servico-largo-resumo{min-width:0}
+#servicos .avulso-card .servico-largo-resumo .avulso-comparacao{width:100%;margin:0}
+#servicos .avulso-card .avulso-comparacao .avulso-incluido{padding:clamp(17px,2vw,25px);background:#fffaf7;border:2px solid #ff641c;box-sizing:border-box;min-width:0}
+#servicos .avulso-card .avulso-comparacao .avulso-incluido h4{font-size:clamp(20px,2.15vw,26px);line-height:1.2;margin:0 0 20px}
+#servicos .avulso-card .avulso-comparacao .avulso-beneficios-tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;padding:0;margin:0;list-style:none}
+#servicos .avulso-card .avulso-comparacao .avulso-beneficio-item{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:7px;min-width:0;padding:10px 12px;margin:0;text-align:center;list-style:none}
+#servicos .avulso-card .avulso-comparacao .avulso-beneficio-item+li{border-left:1px solid #eed5c8}
+#servicos .avulso-card .avulso-comparacao .avulso-feature-icon{width:40px;height:40px;color:#f26321;margin:0 0 7px;flex:none}
+#servicos .avulso-card .avulso-comparacao .avulso-beneficio-item strong{display:block;color:#161616;font-size:clamp(14px,1.2vw,17px);line-height:1.35;font-weight:900}
+#servicos .avulso-card .avulso-comparacao .avulso-beneficio-item span{display:block;color:#434343;font-size:clamp(13px,1vw,15px);line-height:1.5}
+#servicos .avulso-card .servico-largo-opcoes{display:flex;flex-direction:column;justify-content:center;align-items:stretch;padding:0;border:0;min-width:0;min-height:0}
+#servicos .avulso-card .servico-largo-opcoes .price.avulso{width:100%;margin:0;padding:clamp(23px,3vw,34px) clamp(16px,2vw,24px);box-sizing:border-box;border:2px solid #ff641c;background:#fff8f3;color:#161616;font-size:clamp(22px,2.35vw,30px);line-height:1.35}
+#servicos .avulso-card .servico-largo-opcoes .price.avulso span{white-space:normal!important}
+#servicos .avulso-card .servico-largo-opcoes .price.avulso span:nth-child(2){display:block!important;color:#e75b15;font-size:clamp(16px,1.6vw,20px);font-weight:900;margin:12px auto}
+#servicos .avulso-card .servico-largo-opcoes .price.avulso span:nth-child(3){display:block!important;font-size:clamp(16px,1.6vw,21px)!important;line-height:1.45}
+#servicos .avulso-card .servico-largo-acoes{margin-top:24px}
+#servicos .avulso-card .servico-largo-acoes>a{font-size:clamp(13px,1.2vw,15px);min-height:49px}
+@media(max-width:1100px){
+ #servicos .avulso-card .servico-largo-grid{grid-template-columns:minmax(0,1fr);gap:21px}
+ #servicos .avulso-card .servico-largo-opcoes{padding:0;border:0}
+ #servicos .avulso-card .servico-largo-opcoes .price.avulso{max-width:none}
+}
+@media(max-width:740px){
+ #servicos .avulso-card .avulso-intro{font-size:15px;line-height:1.65;margin-bottom:20px}
+ #servicos .avulso-card .avulso-comparacao .avulso-beneficios-tres{grid-template-columns:minmax(0,1fr)}
+ #servicos .avulso-card .avulso-comparacao .avulso-beneficio-item{display:grid;grid-template-columns:44px minmax(0,1fr);grid-template-rows:auto auto;column-gap:15px;row-gap:2px;align-items:start;justify-content:stretch;padding:14px 4px;text-align:left}
+ #servicos .avulso-card .avulso-comparacao .avulso-beneficio-item+li{border-left:0;border-top:1px solid #eed5c8}
+ #servicos .avulso-card .avulso-comparacao .avulso-feature-icon{grid-column:1;grid-row:1/span 2;width:36px;height:36px;margin:2px auto}
+ #servicos .avulso-card .avulso-comparacao .avulso-beneficio-item strong{grid-column:2;grid-row:1;font-size:15px}
+ #servicos .avulso-card .avulso-comparacao .avulso-beneficio-item span{grid-column:2;grid-row:2;font-size:14px}
+ #servicos .avulso-card .servico-largo-opcoes .price.avulso{font-size:24px;padding:21px 15px}
+}
+@media(max-width:580px){
+ #servicos .avulso-card .servico-largo-acoes{grid-template-columns:minmax(0,1fr);gap:10px}
+ #servicos .avulso-card .servico-largo-acoes>a{width:100%;font-size:14px}
+}
 </style>
 <div id="cadastro-online" role="dialog" aria-modal="true" aria-labelledby="cadastro-titulo">
 <div class="cadastro-box"><button class="cadastro-fechar" type="button" onclick="fecharCadastro()" aria-label="Fechar cadastro">×</button>
