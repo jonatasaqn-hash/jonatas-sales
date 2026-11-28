@@ -344,10 +344,10 @@ footer .footer-mark svg{height:100%!important;width:100%!important}
 <div class="avulso-comparacao" aria-label="O que você recebe no Treino On-line Avulso">
 <section class="avulso-incluido" aria-labelledby="avulso-incluido-titulo">
 <h4 id="avulso-incluido-titulo"><span aria-hidden="true">✓</span> O QUE VOCÊ RECEBE</h4>
-<ul>
-<li><span aria-hidden="true">✓</span><span><strong>Treino personalizado</strong>, organizado no aplicativo.</span></li>
-<li><span aria-hidden="true">✓</span><span><strong>3 meses de acesso</strong> ao treino no aplicativo.</span></li>
-<li><span aria-hidden="true">✓</span><span>Possibilidade de <strong>ajustar ou trocar o treino após uma nova contratação</strong> por mais 3 meses.</span></li>
+<ul class="avulso-beneficios-tres">
+<li class="avulso-beneficio-item"><svg class="avulso-feature-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="7" width="30" height="26" rx="2"/><path d="M5 40h38M19 33l-2 7m12-7 2 7M19 16l-5 5 5 5m10-10 5 5-5 5"/></svg><strong>Treino personalizado</strong><span>Organizado no aplicativo.</span></li>
+<li class="avulso-beneficio-item"><svg class="avulso-feature-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="7" y="11" width="34" height="30" rx="3"/><path d="M15 5v12M33 5v12M7 21h34M15 29h5M27 29h5M15 35h5"/></svg><strong>3 meses de acesso</strong><span>Ao treino no aplicativo.</span></li>
+<li class="avulso-beneficio-item"><svg class="avulso-feature-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M36 17a15 15 0 0 0-26 3M10 11v9h9M12 31a15 15 0 0 0 26-3M38 37v-9h-9"/></svg><strong>Possibilidade de ajuste ou troca</strong><span>Do treino, após uma nova contratação por mais 3 meses.</span></li>
 </ul>
 </section>
 </div>
@@ -642,6 +642,19 @@ header .nav a.logo-header .header-logo-sub i,footer .header-logo-sub i{backgroun
 #servicos .consultoria-card .consultoria-atualizacao h5{font-family:'Teko','Barlow Condensed',Impact,sans-serif;color:#1b1b1b;font-size:clamp(20px,2vw,25px);font-weight:900;line-height:1.2;margin:0 0 5px}
 #servicos .consultoria-card .consultoria-atualizacao p{color:#444;font-size:clamp(13px,1.1vw,15px);line-height:1.6;margin:0}
 @media(max-width:580px){#servicos .consultoria-card .consultoria-beneficios-grid{grid-template-columns:minmax(0,1fr)}#servicos .consultoria-card .consultoria-beneficio{min-height:0}#servicos .consultoria-card .consultoria-beneficios{margin-top:18px}}
+
+/* Treino On-line Avulso — opção 2: três benefícios no mesmo painel */
+#servicos .avulso-card .avulso-comparacao{margin-top:16px}
+#servicos .avulso-card .avulso-comparacao .avulso-incluido{padding:20px 18px 18px;background:#fff9f5;border:2px solid #ff641c;border-radius:3px;min-width:0}
+#servicos .avulso-card .avulso-comparacao .avulso-incluido h4{display:flex;align-items:center;gap:10px;color:#111;margin:0 0 18px;font-size:clamp(19px,2.1vw,25px);line-height:1.15}
+#servicos .avulso-card .avulso-comparacao .avulso-beneficios-tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:0;padding:0;list-style:none}
+#servicos .avulso-card .avulso-comparacao .avulso-beneficio-item{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;gap:5px;margin:0;padding:8px 12px;min-width:0;list-style:none;color:#222;overflow-wrap:anywhere}
+#servicos .avulso-card .avulso-comparacao .avulso-beneficio-item+li{border-left:1px solid #e9cdc0}
+#servicos .avulso-card .avulso-comparacao .avulso-feature-icon{color:#f26321;width:38px;height:38px;flex:none;margin:0 0 7px}
+#servicos .avulso-card .avulso-comparacao .avulso-beneficio-item strong{color:#141414;font-size:clamp(12px,1.2vw,16px);font-weight:850;line-height:1.25;display:block}
+#servicos .avulso-card .avulso-comparacao .avulso-beneficio-item span{color:#4b4b4b;font-size:clamp(11px,1vw,14px);line-height:1.4;display:block}
+@media(max-width:1080px){#servicos .avulso-card .servico-largo-grid{grid-template-columns:minmax(0,1fr)}#servicos .avulso-card .servico-largo-opcoes{padding:20px 0 0;border-left:0;border-top:2px solid #ff641c;min-height:0}}
+@media(max-width:630px){#servicos .avulso-card .avulso-comparacao .avulso-beneficios-tres{grid-template-columns:1fr}#servicos .avulso-card .avulso-comparacao .avulso-beneficio-item{padding:14px 10px;gap:5px}#servicos .avulso-card .avulso-comparacao .avulso-beneficio-item+li{border-left:0;border-top:1px solid #e9cdc0}#servicos .avulso-card .avulso-comparacao .avulso-incluido{padding:17px 14px}#servicos .avulso-card .avulso-comparacao .avulso-beneficio-item strong{font-size:16px}#servicos .avulso-card .avulso-comparacao .avulso-beneficio-item span{font-size:14px}}
 </style>
 <div id="cadastro-online" role="dialog" aria-modal="true" aria-labelledby="cadastro-titulo">
 <div class="cadastro-box"><button class="cadastro-fechar" type="button" onclick="fecharCadastro()" aria-label="Fechar cadastro">×</button>
